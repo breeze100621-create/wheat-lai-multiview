@@ -1,0 +1,19 @@
+﻿{
+    "arch":  "timm:efficientnet_b2",
+    "image_size":  384,
+    "batch_size":  8,
+    "epochs":  60,
+    "patience":  99,
+    "dropout":  0.35,
+    "weight_decay":  0.001,
+    "resample":  "box",
+    "backbone_lr":  0.0001,
+    "head_lr":  0.001,
+    "unfreeze_blocks":  -1,
+    "num_workers":  0,
+    "grad_checkpoint":  true,
+    "split_dir":  "E:/wheat_LAI/wheat_LAI_v2/data/splits/basic",
+    "seed":  43,
+    "run_name":  "basic_b2_fpn_s43",
+    "fpn_dim":  128
+}

@@ -1,0 +1,80 @@
+{
+ "table": [
+  {
+   "method": "anchored heteroscedastic head (ours)",
+   "coverage_1sd": 0.6486486486486487,
+   "coverage_2sd": 1.0,
+   "mean_width_1sd": 0.7124611274616137,
+   "mean_width_2sd": 1.3964238098247628,
+   "spearman_vs_sem": 0.37671882408724505,
+   "p_vs_sem": 0.021548086104913874,
+   "sigma_over_sem": 1.03394301523695,
+   "z_sd": 0.9301277860358348,
+   "z_mean": 0.11375251436765105
+  },
+  {
+   "method": "unanchored heteroscedastic head (lambda=0)",
+   "coverage_1sd": 0.6486486486486487,
+   "coverage_2sd": 1.0,
+   "mean_width_1sd": 0.728181056074194,
+   "mean_width_2sd": 1.4272348699054203,
+   "spearman_vs_sem": 0.18278805120910382,
+   "p_vs_sem": 0.2788751279331795,
+   "sigma_over_sem": 1.056756204283361,
+   "z_sd": 0.9037438029670506,
+   "z_mean": 0.26866660266469816
+  },
+  {
+   "method": "deep ensemble (seed dispersion, epistemic only)",
+   "coverage_1sd": 0.2972972972972973,
+   "coverage_2sd": 0.43243243243243246,
+   "mean_width_1sd": 0.22497523549934842,
+   "mean_width_2sd": 0.4409514615787229,
+   "spearman_vs_sem": 0.053579895685158835,
+   "p_vs_sem": 0.7527966372930002,
+   "sigma_over_sem": 0.3264901962786341,
+   "z_sd": 3.082331574406195,
+   "z_mean": 0.6953892360070214
+  },
+  {
+   "method": "split conformal, normalised by sigma",
+   "mean_width_1sd": 1.0289374743877366,
+   "mean_width_2sd": 2.1546243847343587,
+   "coverage_1sd": 0.8108108108108109,
+   "coverage_2sd": 1.0,
+   "spearman_vs_sem": 0.37671882408724505,
+   "p_vs_sem": 0.021548086104913874,
+   "sigma_over_sem": 1.493222119428639,
+   "z_sd": 0.6440429157435336,
+   "z_mean": 0.07876498490464154,
+   "note": "q1=1.444 q2=3.024"
+  },
+  {
+   "method": "split conformal, plain",
+   "coverage_1sd": 0.8108108108108109,
+   "coverage_2sd": 1.0,
+   "mean_width_1sd": 0.897278833389282,
+   "mean_width_2sd": 1.8565361976623533,
+   "spearman_vs_sem": 0.0,
+   "p_vs_sem": 1.0,
+   "sigma_over_sem": 0.0,
+   "z_sd": NaN,
+   "z_mean": NaN,
+   "note": "constant width r1=0.449 r2=0.928"
+  },
+  {
+   "method": "MC dropout (30 stochastic passes)",
+   "coverage_1sd": 0.43243243243243246,
+   "coverage_2sd": 0.7027027027027027,
+   "mean_width_1sd": 0.4688319459459459,
+   "mean_width_2sd": 0.9189106140540539,
+   "spearman_vs_sem": 0.17496443812233284,
+   "p_vs_sem": 0.3003162959742107,
+   "sigma_over_sem": 0.6803817038521521,
+   "z_sd": 1.8434765335325256,
+   "z_mean": 0.3166432690867816
+  }
+ ],
+ "mean_sem": 0.3445359739184166,
+ "n_regions": 37
+}

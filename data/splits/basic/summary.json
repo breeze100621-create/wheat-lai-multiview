@@ -1,0 +1,83 @@
+{
+  "source_labels": "E:\\wheat_LAI\\wheat_LAI_v2\\data\\labels\\LAI_labels.csv",
+  "seed": 42,
+  "val_frac": 0.15,
+  "test_frac": 0.15,
+  "stratified_by": "location_group",
+  "region_overlap": 0,
+  "regions_covered": 243,
+  "splits": [
+    {
+      "split": "train",
+      "regions": 170,
+      "images": 680,
+      "lai_mean": 2.6644,
+      "lai_std": 1.0857,
+      "lai_min": 0.38,
+      "lai_max": 5.3,
+      "locations": [
+        "AL",
+        "YD"
+      ],
+      "groups": [
+        "AL_AD3",
+        "AL_AD5",
+        "AL_CK1",
+        "AL_CK3",
+        "AL_CK5",
+        "YD_AD1",
+        "YD_AD2",
+        "YD_CK1",
+        "YD_CK2"
+      ]
+    },
+    {
+      "split": "val",
+      "regions": 36,
+      "images": 144,
+      "lai_mean": 2.7083,
+      "lai_std": 1.2557,
+      "lai_min": 0.52,
+      "lai_max": 5.66,
+      "locations": [
+        "AL",
+        "YD"
+      ],
+      "groups": [
+        "AL_AD3",
+        "AL_AD5",
+        "AL_CK1",
+        "AL_CK3",
+        "AL_CK5",
+        "YD_AD1",
+        "YD_AD2",
+        "YD_CK1",
+        "YD_CK2"
+      ]
+    },
+    {
+      "split": "test",
+      "regions": 37,
+      "images": 148,
+      "lai_mean": 2.7357,
+      "lai_std": 1.0598,
+      "lai_min": 1.0,
+      "lai_max": 5.26,
+      "locations": [
+        "AL",
+        "YD"
+      ],
+      "groups": [
+        "AL_AD3",
+        "AL_AD5",
+        "AL_CK1",
+        "AL_CK3",
+        "AL_CK5",
+        "YD_AD1",
+        "YD_AD2",
+        "YD_CK1",
+        "YD_CK2"
+      ]
+    }
+  ]
+}

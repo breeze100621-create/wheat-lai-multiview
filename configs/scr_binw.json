@@ -1,0 +1,15 @@
+﻿{
+    "resample":  "box",
+    "arch":  "resnet18",
+    "num_workers":  0,
+    "batch_size":  8,
+    "epochs":  60,
+    "image_size":  384,
+    "dropout":  0.35,
+    "seed":  42,
+    "weight_decay":  0.001,
+    "patience":  99,
+    "split_dir":  "E:/wheat_LAI/wheat_LAI_v2/data/splits/cv5/fold1",
+    "bin_weight":  "balanced",
+    "run_name":  "scr_binw"
+}

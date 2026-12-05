@@ -1,0 +1,21 @@
+﻿{
+    "split_dir":  "E:/wheat_LAI/wheat_LAI_v2/data/splits/basic",
+    "arch":  "timm:efficientnet_b2",
+    "image_size":  384,
+    "batch_size":  4,
+    "epochs":  60,
+    "patience":  99,
+    "dropout":  0.35,
+    "weight_decay":  0.001,
+    "resample":  "box",
+    "backbone_lr":  0.0001,
+    "head_lr":  0.001,
+    "unfreeze_blocks":  -1,
+    "seed":  44,
+    "num_workers":  0,
+    "ct_enabled":  true,
+    "ct_dim":  128,
+    "ct_layers":  1,
+    "ct_grid":  6,
+    "run_name":  "b4_ct_s44"
+}

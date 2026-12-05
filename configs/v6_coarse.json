@@ -1,0 +1,6 @@
+﻿{
+  "split_dir": "E:\\wheat_LAI\\wheat_LAI_v2\\data\\splits\\basic",
+  "image_size": 384, "batch_size": 8, "epochs": 60, "patience": 99,
+  "dropout": 0.35, "weight_decay": 0.001,
+  "pool_stride": 4, "seed": 42, "num_workers": 0, "run_name": "v6_coarse_stride64"
+}

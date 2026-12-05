@@ -1,0 +1,12 @@
+﻿{
+  "split_dir": "E:\\wheat_LAI\\wheat_LAI_v2\\data\\splits\\basic",
+  "image_size": 512,
+  "multi_scale": true,
+  "small_scale": 0.75,
+  "use_prior": true,
+  "batch_size": 8,
+  "epochs": 60,
+  "seed": 42,
+  "num_workers": 4,
+  "run_name": "v3_ms_prior_seed42"
+}

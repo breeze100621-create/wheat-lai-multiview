@@ -1,0 +1,18 @@
+﻿{
+    "weight_decay":  0.001,
+    "epochs":  60,
+    "run_name":  "cross_al2yd_s43",
+    "arch":  "timm:efficientnet_b2",
+    "grad_checkpoint":  true,
+    "unfreeze_blocks":  -1,
+    "split_dir":  "E:/wheat_LAI/wheat_LAI_v2/data/splits/cross_al2yd",
+    "patience":  99,
+    "num_workers":  0,
+    "dropout":  0.35,
+    "resample":  "box",
+    "head_lr":  0.001,
+    "seed":  43,
+    "batch_size":  8,
+    "image_size":  384,
+    "backbone_lr":  0.0001
+}

@@ -1,0 +1,19 @@
+{
+  "split_dir": "E:\\wheat_LAI\\wheat_LAI_v2\\data\\splits\\cv5\\fold1",
+  "image_size": 384,
+  "batch_size": 8,
+  "epochs": 60,
+  "patience": 99,
+  "num_workers": 0,
+  "dropout": 0.35,
+  "weight_decay": 0.001,
+  "resample": "box",
+  "aug_mode": "preserve",
+  "backbone_lr": 0.0001,
+  "head_lr": 0.001,
+  "unfreeze_blocks": -1,
+  "tta": true,
+  "run_name": "smoke_cv_f1",
+  "arch": "timm:efficientnet_b2",
+  "seed": 42
+}

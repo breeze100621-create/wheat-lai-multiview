@@ -1,0 +1,29 @@
+Data licence
+============
+
+The data files in this repository and in the accompanying Zenodo record are
+licensed under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0).
+
+This covers, but is not limited to:
+
+    data/labels/LAI_labels.csv
+    data/features/region_label_precision.csv
+    data/splits/
+    results/
+    runs/*/last_*_predictions.csv
+    runs/*/best_*_predictions.csv
+    runs/*/metrics.json
+    readings.csv
+
+You are free to share and adapt the material for any purpose, including
+commercially, provided you give appropriate credit, link to the licence and
+indicate whether changes were made.
+
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The source code in `code/` and `configs/` is licensed separately under the MIT
+licence; see LICENSE.
+
+The canopy images and the trained weights are not covered by this repository.
+They are available from the corresponding author on reasonable request.

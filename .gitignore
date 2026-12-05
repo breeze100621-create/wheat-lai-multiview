@@ -1,0 +1,39 @@
+# Training artefacts that are too large to deposit; the predictions and metrics
+# inside each run folder are kept, the weights, logs and checkpoints are not.
+runs/*/last.pth
+runs/*/best.pth
+runs/*/ema.pth
+runs/*/*.pth
+runs/*/*.pt
+runs/*/*.ckpt
+runs/*/train.log
+runs/*/events.out.tfevents.*
+runs/*/*.png
+
+# 12 GB of training logs, deliberately not retained
+logs/
+runs/_archive/
+
+# 713 MB of canopy images and the checkpoints, offered on request
+data/images/
+checkpoints/
+
+# The internal draft workspace
+docs/_internal/
+*.docx
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+env/
+*.egg-info/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

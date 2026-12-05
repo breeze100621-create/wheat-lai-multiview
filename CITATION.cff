@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the article below."
+title: "Measurement-noise-supervised multi-view network for leaf-area-index estimation from smartphone canopy images"
+abstract: >-
+  Code and derived data for a multi-view regression network that estimates the leaf area index of winter
+  wheat from four rectified smartphone views of a 0.25 m2 quadrat. A variance head is anchored to the
+  measured standard error of the retained ceptometer readings. The five-seed ensemble reaches R2 = 0.9038
+  on 243 regions against a label-reliability ceiling of ICC(1,5) = 0.903.
+type: software
+authors:
+  - family-names: Wang
+    given-names: Weifeng
+    affiliation: "College of Information and Electrical Engineering, China Agricultural University, Beijing 100083, China"
+  - family-names: Su
+    given-names: Shan
+    affiliation: "College of Information and Electrical Engineering, China Agricultural University, Beijing 100083, China"
+  - family-names: Sun
+    given-names: Qi
+    affiliation: "College of Science, China Agricultural University, Beijing 100083, China"
+  - family-names: Ji
+    given-names: Guangyao
+    affiliation: "College of Science, China Agricultural University, Beijing 100083, China"
+  - family-names: Huang
+    given-names: Feng
+    affiliation: "College of Science, China Agricultural University, Beijing 100083, China"
+    email: "huangfeng@cau.edu.cn"
+license: MIT
+version: "1.1.0"
+date-released: "2026-12-04"
+keywords:
+  - leaf area index
+  - wheat
+  - label noise
+  - measurement uncertainty
+  - multi-view learning
+  - deep regression
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24845923"
+    description: "Deposited data record on Zenodo"

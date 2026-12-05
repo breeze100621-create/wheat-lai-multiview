@@ -1,0 +1,155 @@
+{
+  "source_labels": "E:\\wheat_LAI\\wheat_LAI_v2\\data\\labels\\LAI_labels.csv",
+  "seed": 42,
+  "folds": 5,
+  "stratified_by": "location_group",
+  "regions_total": 243,
+  "fold_detail": [
+    {
+      "fold": 1,
+      "splits": {
+        "train": {
+          "regions": 164,
+          "images": 656,
+          "lai_mean": 2.674,
+          "lai_std": 1.123,
+          "lai_min": 0.38,
+          "lai_max": 5.66
+        },
+        "val": {
+          "regions": 30,
+          "images": 120,
+          "lai_mean": 2.674,
+          "lai_std": 1.1499,
+          "lai_min": 0.52,
+          "lai_max": 5.3
+        },
+        "test": {
+          "regions": 49,
+          "images": 196,
+          "lai_mean": 2.7122,
+          "lai_std": 1.033,
+          "lai_min": 0.96,
+          "lai_max": 5.3
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "splits": {
+        "train": {
+          "regions": 164,
+          "images": 656,
+          "lai_mean": 2.72,
+          "lai_std": 1.0876,
+          "lai_min": 0.52,
+          "lai_max": 5.66
+        },
+        "val": {
+          "regions": 30,
+          "images": 120,
+          "lai_mean": 2.6647,
+          "lai_std": 0.9626,
+          "lai_min": 1.0,
+          "lai_max": 4.94
+        },
+        "test": {
+          "regions": 49,
+          "images": 196,
+          "lai_mean": 2.5641,
+          "lai_std": 1.2463,
+          "lai_min": 0.38,
+          "lai_max": 5.26
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "splits": {
+        "train": {
+          "regions": 164,
+          "images": 656,
+          "lai_mean": 2.6795,
+          "lai_std": 1.1309,
+          "lai_min": 0.72,
+          "lai_max": 5.66
+        },
+        "val": {
+          "regions": 30,
+          "images": 120,
+          "lai_mean": 2.78,
+          "lai_std": 1.0063,
+          "lai_min": 0.38,
+          "lai_max": 5.04
+        },
+        "test": {
+          "regions": 49,
+          "images": 196,
+          "lai_mean": 2.629,
+          "lai_std": 1.0905,
+          "lai_min": 0.52,
+          "lai_max": 4.94
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "splits": {
+        "train": {
+          "regions": 165,
+          "images": 660,
+          "lai_mean": 2.6916,
+          "lai_std": 1.1334,
+          "lai_min": 0.38,
+          "lai_max": 5.3
+        },
+        "val": {
+          "regions": 30,
+          "images": 120,
+          "lai_mean": 2.624,
+          "lai_std": 1.0667,
+          "lai_min": 0.58,
+          "lai_max": 4.92
+        },
+        "test": {
+          "regions": 48,
+          "images": 192,
+          "lai_mean": 2.6838,
+          "lai_std": 1.0468,
+          "lai_min": 0.94,
+          "lai_max": 5.66
+        }
+      }
+    },
+    {
+      "fold": 5,
+      "splits": {
+        "train": {
+          "regions": 165,
+          "images": 660,
+          "lai_mean": 2.624,
+          "lai_std": 1.1031,
+          "lai_min": 0.38,
+          "lai_max": 5.3
+        },
+        "val": {
+          "regions": 30,
+          "images": 120,
+          "lai_mean": 2.774,
+          "lai_std": 1.1246,
+          "lai_min": 0.92,
+          "lai_max": 5.66
+        },
+        "test": {
+          "regions": 48,
+          "images": 192,
+          "lai_mean": 2.8225,
+          "lai_std": 1.1028,
+          "lai_min": 0.74,
+          "lai_max": 5.3
+        }
+      }
+    }
+  ],
+  "oof_regions": 243
+}

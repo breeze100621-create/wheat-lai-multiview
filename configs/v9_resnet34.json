@@ -1,0 +1,17 @@
+﻿{
+  "split_dir": "E:\\wheat_LAI\\wheat_LAI_v2\\data\\splits\\basic",
+  "arch": "timm:resnet34",
+  "image_size": 384,
+  "batch_size": 8,
+  "epochs": 60,
+  "patience": 99,
+  "dropout": 0.35,
+  "weight_decay": 0.001,
+  "resample": "box",
+  "backbone_lr": 0.0001,
+  "head_lr": 0.001,
+  "unfreeze_blocks": -1,
+  "seed": 42,
+  "num_workers": 0,
+  "run_name": "v9_resnet34"
+}

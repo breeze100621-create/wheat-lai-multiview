@@ -1,0 +1,19 @@
+﻿{
+    "weight_decay":  0.001,
+    "epochs":  60,
+    "run_name":  "cross_yd2al_gn_s44",
+    "arch":  "timm:efficientnet_b2",
+    "grad_checkpoint":  true,
+    "unfreeze_blocks":  -1,
+    "split_dir":  "E:/wheat_LAI/wheat_LAI_v2/data/splits/cross_yd2al",
+    "patience":  99,
+    "num_workers":  0,
+    "dropout":  0.35,
+    "resample":  "box",
+    "head_lr":  0.001,
+    "seed":  44,
+    "batch_size":  8,
+    "image_size":  384,
+    "backbone_lr":  0.0001,
+    "norm":  "gn"
+}

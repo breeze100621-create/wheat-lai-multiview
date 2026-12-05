@@ -1,0 +1,10 @@
+﻿{
+  "split_dir": "E:\\wheat_LAI\\wheat_LAI_v2\\data\\splits\\basic",
+  "image_size": 512,
+  "multi_scale": false,
+  "batch_size": 8,
+  "epochs": 60,
+  "seed": 42,
+  "num_workers": 4,
+  "run_name": "ablate_512_single"
+}

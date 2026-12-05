@@ -1,0 +1,17 @@
+﻿{
+  "split_dir": "E:\\wheat_LAI\\wheat_LAI_v2\\data\\splits\\basic",
+  "arch": "dinov2_vits14",
+  "image_size": 392,
+  "batch_size": 8,
+  "epochs": 60,
+  "patience": 99,
+  "dropout": 0.35,
+  "weight_decay": 0.001,
+  "resample": "box",
+  "backbone_lr": 0.000002,
+  "head_lr": 0.0005,
+  "unfreeze_blocks": 12,
+  "seed": 42,
+  "num_workers": 0,
+  "run_name": "v8_dino_ftall"
+}

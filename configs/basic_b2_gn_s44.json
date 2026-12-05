@@ -1,0 +1,21 @@
+﻿{
+    "weight_decay":  0.001,
+    "resample":  "box",
+    "epochs":  60,
+    "unfreeze_blocks":  -1,
+    "dropout":  0.35,
+    "split_dir":  "E:/wheat_LAI/wheat_LAI_v2/data/splits/basic",
+    "gem_p":  3,
+    "batch_size":  8,
+    "arch":  "timm:efficientnet_b2",
+    "run_name":  "basic_b2_gn_s44",
+    "pool_mode":  "gem",
+    "seed":  44,
+    "backbone_lr":  0.0001,
+    "image_size":  384,
+    "num_workers":  0,
+    "head_lr":  0.001,
+    "patience":  99,
+    "grad_checkpoint":  true,
+    "norm":  "gn"
+}
